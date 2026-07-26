@@ -1,0 +1,17 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+*.dSYM
+flutter_*.png
+*.iml
+.metadata
+.DS_Store
+*.zip
+.agents
